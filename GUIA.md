@@ -164,6 +164,14 @@ Objetivo: ROE < 2:1 desde ~85 MHz hasta pasado 1 GHz, medida en exterior.
 - Mala solo por debajo de 90–100 MHz → varillas del cono cortas o cono muy abierto (ciérralo a 25°).
 - Picos sueltos en UHF → alguna varilla distinta en longitud o ángulo.
 
+**Planos de referencia y repetibilidad**
+
+- Identifica en cada barrido el plano de referencia, en el conector de la antena o en el extremo de la bajada junto al receptor. Registra la impedancia compleja (R y X) y la ROE.
+- Repite la medida tras el montaje final, con mástil, bajada y bridas definitivos. Si cambia al mover el coaxial, comprueba el efecto de un choque de modo común adecuado para la banda.
+- Haz también un barrido en el lado del receptor, calibrando en ese plano. Una bajada larga y con pérdidas puede enmascarar una mala adaptación, porque atenúa la reflexión que ve el VNA.
+
+Método adaptado de [modelado de antenas](https://www.sarcnet.org/antenna-modelling.html) y [líneas de alimentación y baluns](https://www.sarcnet.org/feed-lines-and-baluns.html) de SARCNET.
+
 **Sin analizador:** compara con la antena anterior los niveles de canal 16 (156,800), AIS (161,975), una torre de aeropuerto cercana y una FM débil, o cuenta los barcos AIS recibidos en una hora.
 
 ## 8. Instalación
